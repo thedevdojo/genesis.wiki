@@ -1,6 +1,6 @@
 # `login.blade.php` Documentation 📚
 
-The `login.blade.php` file is a Laravel Blade view that handles user authentication. This includes both handling login attempts and displaying the login form.
+The `login.blade.php` file is a view that handles user authentication. This includes both handling login attempts and displaying the login form.
 
 ## Dependencies 👪
 The file begins by importing several dependencies. These are:
