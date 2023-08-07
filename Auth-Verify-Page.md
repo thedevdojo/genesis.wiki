@@ -1,5 +1,3 @@
-# Documentation for verify.blade.php 📖
-
 `verify.blade.php` is a Laravel Blade template for handling email verification features in your application. This template contains both the front-end structure of the page and the backend verification logic.
 
 ## PHP Code 🧑‍💻
